@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Wagner SoulBopeDevEng</title>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta content="" name="keywords">
+  <meta content="" name="description">
+ 
+  <!-- Favicons -->
+  <link href="{{ url_for('static', filename= 'img/icosoul.png') }}" rel="icon">
+  <link href="{{ url_for('static', filename= 'img/icosoul.png') }}" rel="apple-touch-icon">
+
+  <!-- Bootstrap CSS File -->
+  <link href="{{ url_for('static', filename= 'lib/bootstrap/css/bootstrap.min.css') }}" rel="stylesheet">
+
+  <!-- Libraries CSS Files -->
+  <link href="{{ url_for('static', filename= 'lib/font-awesome/css/font-awesome.min.css') }}" rel="stylesheet">
+  <link href="{{ url_for('static', filename= 'lib/animate/animate.min.css') }}" rel="stylesheet">
+  <link href="{{ url_for('static', filename= 'lib/ionicons/css/ionicons.min.css') }}" rel="stylesheet">
+  <link href="{{ url_for('static', filename= 'lib/owlcarousel/assets/owl.carousel.min.css') }}" rel="stylesheet">
+  <link href="{{ url_for('static', filename= 'lib/lightbox/css/lightbox.min.css') }}" rel="stylesheet">
+
+  <!-- Main Stylesheet File -->
+  <link href="{{ url_for('static', filename= 'css/style.css') }}" rel="stylesheet">
+
+</head>
+
+<body id="page-top">
+
+  <!--/ Nav Star /-->
+  <nav class="navbar navbar-b navbar-trans navbar-expand-md fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand js-scroll" href="#page-top"><img src="{{ url_for('static', filename= 'img/icosoul.png') }}" alt="soulbope" style="height:2rem; padding-bottom: 0.3rem;"> SoulBopeDev</a> 
+      <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarDefault"
+        aria-controls="navbarDefault" aria-expanded="false" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="navbar-collapse collapse justify-content-end" id="navbarDefault">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link js-scroll active" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link js-scroll" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link js-scroll" href="#service">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link js-scroll" href="#work">Works</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link js-scroll" href="#blog">Comments</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link js-scroll" href="#contact">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link js-scroll" href="/"><img src="{{ url_for('static', filename= 'img/bra.png') }}" alt="soulbope" style="height:2rem; padding-bottom: 0.3rem;"></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!--/ Nav End /-->
+
+  <!--/ Intro Skew Star /-->
+  <div id="home" class="intro route bg-image" style="background-image: url( '{{ url_for( "static", filename= "img/wintro.jpg" ) }}' )">
+    <div class="overlay-itro"></div>
+    <div class="intro-content display-table">
+      <div class="table-cell">
+        <div class="container">
+          <!--<p class="display-6 color-d">Hello, world!</p>-->
+          <h1 class="intro-title mb-4">I'm Wagner Oliveira</h1>
+          <p class="intro-subtitle"><span class="text-slider-items">Software engineer, graduating on Hyperautomation, Designer 3D, Robotic Process Automation Developer,</span><strong class="text-slider"></strong></p>
+          <!-- <p class="pt-3"><a class="btn btn-primary btn js-scroll px-4" href="#about" role="button">Learn More</a></p> -->
+        </div>
+      </div>
+    </div>
+  </div>
+  <!--/ Intro Skew End /-->
+
+  <section id="about" class="about-mf sect-pt4 route">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-12">
+          <div class="box-shadow-full">
+            <div class="row">
+              <div class="col-md-6">
+                <div class="row">
+                  <div class="col-sm-6 col-md-5">
+                    <div class="about-img">
+                      <img src="{{ url_for('static', filename= 'img/foto.PNG') }}" class="img-fluid rounded b-shadow-a" alt="">
+                    </div>
+                  </div>
+                  <div class="col-sm-6 col-md-7">
+                    <div class="about-info">
+                      <p><span class="title-s">Name: </span> <span>Wagner Oliveira</span></p>
+                      <p><span class="title-s">Role: </span> <span>Software Engineer / 3D Designer</span></p>
+                      <p><span class="title-s">Email: </span> <span>soulbopedev@yahoo.com</span></p>
+                      <p><span class="title-s">Tel: </span> <span>(22) 99724-3748</span></p>
+                    </div>
+                  </div>
+                </div>
+                <div class="skill-mf">
+                  <p class="title-s">Skill</p>
+                  <span>SKETCHUP 3D</span> <span class="pull-right">80%</span>
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0"
+                      aria-valuemax="100"></div>
+                  </div>
+                  <span>PYTHON / PYQT5 </span> <span class="pull-right">80%</span>
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" style="width: 80%;" aria-valuenow="80" aria-valuemin="0"
+                      aria-valuemax="100"></div>
+                  </div>
+                  <span>SQL</span> <span class="pull-right">70%</span>
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" style="width: 70%" aria-valuenow="70" aria-valuemin="0"
+                      aria-valuemax="100"></div>
+                  </div>
+                 
+                  <span>FIREBASE</span> <span class="pull-right">30%</span>
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" style="width: 30%" aria-valuenow="30" aria-valuemin="0"
+                      aria-valuemax="100"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="about-me pt-4 pt-md-0">
+                  <div class="title-box-2">
+                    <h5 class="title-left">
+                      About me
+                    </h5>
+                  </div>                  
+                  <p class="lead">                    
+                    Starts as a computer technician, evolving to a logistics analyst, and the next step was on offshore.
+                    Even knowing that my dream was on software development,
+                    needed look for a technician college, that way i could join a better salary and time to enjoy with my family.
+                  </p>                  
+                  <p class="lead">
+                    Now, as a software engineer, graduating on RPA and Hyperautomation, my passion for programming join a 3D creation. 
+                    I have Python skills to automate business processes and experience with the 3D creation. 
+                  </p>
+                  <p class="lead">
+                    My goal is to create innovative solutions that positively impact people's lives, 
+                    combining my expertise in programming and 3D modeling.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--/ Section Services Star /-->
+  <section id="service" class="services-mf route">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-12">
+          <div class="title-box text-center">
+            <h3 class="title-a">
+              Services
+            </h3>
+            <p class="subtitle-a">
+              Some works i have been doing
+            </p>
+            <div class="line-mf"></div>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="service-box">
+            <div class="service-ico">
+              <span class="ico-circle"><i class="ion-monitor"></i></span>
+            </div>
+            <div class="service-content">
+              <h2 class="s-title">PROCESS AUTOMATION (RPA)</h2>
+              <p class="s-description text-center">
+                I analyze daily or routine processes. From there I create software solutions 
+                with a friendly interface so that it can be done with a bit or no human action.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-box">
+            <div class="service-ico">
+              <span class="ico-circle"><i class="ion-code-working"></i></span>
+            </div>
+            <div class="service-content">
+              <h2 class="s-title">DEVELOPMENT OF DESKTOP APPLICATIONS</h2>
+              <p class="s-description text-center">                
+                Creation of personalized software made with care to meet your needs.
+                Always focused on cut off the edges and maintaining the program without time-consuming processes.
+              </p>
+            </div>
+          </div>
+        </div>  
+        <div class="col-md-4">
+          <div class="service-box">
+            <div class="service-ico">
+              <span class="ico-circle"><i class="ion-cube"></i></span>
+            </div>
+            <div class="service-content">
+              <h2 class="s-title">3D MOLEDING</h2>
+              <p class="s-description text-center">
+                Creation of 3D models from plans, ideas and/or structural drawings
+                With the option of creating a humanized render, that is, simulating reality
+                Here you will find some done projects
+              </p>
+              <p class="s-description text-center">                
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-box">
+            <div class="service-ico">
+              <span class="ico-circle"><i class="ion-paintbrush"></i></span>
+            </div>
+            <div class="service-content">
+              <h2 class="s-title">MODERN POWER POINT</h2>
+              <p class="s-description text-center">
+                I transform that boring presentation into something worthy of a modern presentation,                 
+                without the use of animations, in case you thought about it.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-box">
+            <div class="service-ico">
+              <span class="ico-circle"><i class="ion-stats-bars"></i></span>
+            </div>
+            <div class="service-content">
+              <h2 class="s-title">DATA ANALISYS</h2>
+              <p class="s-description text-center">
+                I create reports based on Database management,
+                assisting in decision making based on data processing.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-box">
+            <div class="service-ico">
+              <span class="ico-circle"><i class="ion-email"></i></span>
+            </div>
+            <div class="service-content">
+              <h2 class="s-title">DATA SCRAPING</h2>
+              <p class="s-description text-center">
+                I create personalized automatic report sending services via email 
+                with diverse information available on the internet for monitoring.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--/ Section Services End /-->
+
+  <div class="section-counter paralax-mf bg-image" style="background-image: url( {{ url_for("static", filename= "img/counters-bg2.jpg") }} )">
+    <div class="overlay-mf"></div>
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-3 col-lg-3">
+          <div class="counter-box">
+            <div class="counter-ico">
+              <span class="ico-circle"><i class="ion-checkmark-round"></i></span>
+            </div>
+            <div class="counter-num">
+              <p class="counter">8</p>
+              <span class="counter-text">DONE WORKS</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-3 col-lg-3">
+          <div class="counter-box pt-4 pt-md-0">
+            <div class="counter-ico">
+              <span class="ico-circle"><i class="ion-ios-calendar-outline"></i></span>
+            </div>
+            <div class="counter-num">
+              <p class="counter">4</p>
+              <span class="counter-text">YEARS OF EXPERIENCE</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-3 col-lg-3">
+          <div class="counter-box pt-4 pt-md-0">
+            <div class="counter-ico">
+              <span class="ico-circle"><i class="ion-ios-people"></i></span>
+            </div>
+            <div class="counter-num">
+              <p class="counter">5</p>
+              <span class="counter-text">CLIENTS</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-3 col-lg-3">
+          <div class="counter-box pt-4 pt-md-0">
+            <div class="counter-ico">
+              <span class="ico-circle"><i class="ion-ribbon-a"></i></span>
+            </div>
+            <div class="counter-num">
+              <p class="counter">1</p>
+              <span class="counter-text">AWARDS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--/ Section Portfolio Star /-->
+  <section id="work" class="portfolio-mf sect-pt4 route">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-12">
+          <div class="title-box text-center">
+            <h3 class="title-a">
+              PORTFOLIO
+            </h3>
+            <p class="subtitle-a">
+              Some work I've done so far
+            </p>
+            <div class="line-mf"></div>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="work-box">
+            <a href="{{ url_for('static', filename= 'img/easyptbig.jpg') }}" data-lightbox="gallery-mf">
+              <div class="work-img">
+                <img src="{{ url_for('static', filename= 'img/easypt.png') }}" alt="" class="img-fluid">
+              </div>
+              <div class="work-content">
+                <div class="row">
+                  <div class="col-sm-8">
+                    <h2 class="w-title">EasyPT</h2>                    
+                    <div class="w-more">
+                      <span class="w-ctegory">PROCESS AUTOMATION (RPA)</span> / <span class="w-date">Nov. 2022</span>
+                      <hr /> 
+                      <div class="w-date">Creation of an application, aiming to automate the creation of work permits, which took a lot of operating time</div>
+                    </div>                    
+                  </div>
+                  <div class="col-sm-4">
+                    <div class="w-like">
+                      <span class="ion-monitor"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="work-box">
+            <a href="{{ url_for('static', filename= 'img/easytbtbig.jpg') }}" data-lightbox="gallery-mf">
+              <div class="work-img">
+                <img src="{{ url_for('static', filename= 'img/easytbt.png') }}" alt="" class="img-fluid">
+              </div>
+              <div class="work-content">
+                <div class="row">
+                  <div class="col-sm-8">
+                    <h2 class="w-title">Easy TBT</h2>
+                    <div class="w-more">
+                      <span class="w-ctegory">PROCESS AUTOMATION (RPA)</span> / <span class="w-date">Fev. 2023</span>
+                      <hr /> 
+                      <div class="w-date">Creation of an application, aiming to automate the creation of ToolBoxTalk reports, which took a lot of operating time</div>
+                    </div>
+                  </div>
+                  <div class="col-sm-4">
+                    <div class="w-like">
+                      <span class="ion-monitor"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="work-box">
+            <a href="{{ url_for('static', filename= 'img/fitpicSem.jpg') }}" data-lightbox="gallery-mf">
+              <div class="work-img">
+                <img src="{{ url_for('static', filename= 'img/wordcut2.png') }}" alt="" class="img-fluid">
+              </div>
+              <div class="work-content">
+                <div class="row">
+                  <div class="col-sm-8">
+                    <h2 class="w-title">Easy Fit picture</h2>
+                    <div class="w-more">
+                      <span class="w-ctegory">PROCESS AUTOMATION (RPA)</span> / <span class="w-date">Mar. 2022</span>
+                      <hr /> 
+                      <div class="w-date">Creation of an application, aiming to automate the photo formatting process, preparing them for future reports and reducing their size by 70%</div>
+                    </div>
+                  </div>
+                  <div class="col-sm-4">
+                    <div class="w-like">
+                      <span class="ion-monitor"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="work-box">
+            <a href="{{ url_for('static', filename= 'img/cozinha.jpg') }}" data-lightbox="gallery-mf">
+              <div class="work-img">
+                <img src="{{ url_for('static', filename= 'img/cozinhaReal.jpeg') }}" alt="" class="img-fluid">
+              </div>
+              <div class="work-content">
+                <div class="row">
+                  <div class="col-sm-8">
+                    <h2 class="w-title">Modern kitchen design with open concept</h2>
+                    <div class="w-more">
+                      <span class="w-ctegory">3D MOLEDING</span> / <span class="w-date">Out. 2022</span>
+                      <hr /> 
+                      <div class="w-date">A project designed to create custom-made furniture for an open concept kitchen</div>
+                    </div>
+                  </div>
+                  <div class="col-sm-4">
+                    <div class="w-like">
+                      <span class="ion-cube"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="work-box">
+            <a href="{{ url_for('static', filename= 'img/externo.jpg') }}" data-lightbox="gallery-mf">
+              <div class="work-img">
+                <img src="{{ url_for('static', filename= 'img/externo2.jpeg') }}" alt="" class="img-fluid">
+              </div>
+              <div class="work-content">
+                <div class="row">
+                  <div class="col-sm-8">
+                    <h2 class="w-title">General renovation project + gourmet area</h2>
+                    <div class="w-more">
+                      <span class="w-ctegory">3D MOLEDING</span> / <span class="w-date">Set. 2022</span>
+                      <hr /> 
+                      <div class="w-date">A project aimed at a general renovation, with the aim of reducing additional construction costs</div>
+                    </div>
+                  </div>
+                  <div class="col-sm-4">
+                    <div class="w-like">
+                      <span class="ion-cube"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="work-box">
+            <a href="{{ url_for('static', filename= 'img/interno.jpg') }}" data-lightbox="gallery-mf">
+              <div class="work-img">
+                <img src="{{ url_for('static', filename= 'img/interno2.jpeg') }}" alt="" class="img-fluid">
+              </div>
+              <div class="work-content">
+                <div class="row">
+                  <div class="col-sm-8">
+                    <h2 class="w-title">Internal reform project</h2>
+                    <div class="w-more">
+                      <span class="w-ctegory">3D MOLEDING</span> / <span class="w-date">Sep. 2022</span>
+                      <hr /> 
+                      <div class="w-date">A project aimed at a general renovation, with the aim of reducing additional construction costs</div>
+                    </div>
+                  </div>
+                  <div class="col-sm-4">
+                    <div class="w-like">
+                      <span class="ion-cube"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="work-box">
+            <a href="{{ url_for('static', filename= 'img/pilates.png') }}" data-lightbox="gallery-mf">
+              <div class="work-img">
+                <img src="{{ url_for('static', filename= 'img/pilatespeq2.png') }}" alt="" class="img-fluid">
+              </div>
+              <div class="work-content">
+                <div class="row">
+                  <div class="col-sm-8">
+                    <h2 class="w-title">Pilates studio management software</h2>
+                    <div class="w-more">
+                      <span class="w-ctegory">DESKTOP APPLICATIONS</span> / <span class="w-date">Abr. 2024</span>
+                      <hr /> 
+                      <div class="w-date">A desktop app made to manage a pilates studio, developed in <b>Python</b></div>
+                    </div>
+                  </div>
+                  <div class="col-sm-4">
+                    <div class="w-like">
+                      <span class="ion-code-working"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="work-box">
+            <a href="{{ url_for('static', filename= 'img/plan.png') }}" data-lightbox="gallery-mf">
+              <div class="work-img">
+                <img src="{{ url_for('static', filename= 'img/plan.png') }}" alt="" class="img-fluid">
+              </div>
+              <div class="work-content">
+                <div class="row">
+                  <div class="col-sm-8">
+                    <h2 class="w-title">Excel file with automatic data scraping</h2>
+                    <div class="w-more">
+                      <span class="w-ctegory">DATA SCRAPING</span> / <span class="w-date">Abr. 2024</span>
+                      <hr /> 
+                      <div class="w-date">A spreadsheet with data scraping, pivot tables and pivot charts, for management and decision making</div>
+                    </div>
+                  </div>
+                  <div class="col-sm-4">
+                    <div class="w-like">
+                      <span class="ion-email"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>  
+  <!--/ Section Portfolio End /-->
+
+  <!--/ Section Testimonials Star /-->
+  <div class="testimonials paralax-mf bg-image" style="background-image: url( {{ url_for("static", filename= "img/overlay-bg2.jpg") }} )">
+    <div class="overlay-mf"></div>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12">
+          <div id="testimonial-mf" class="owl-carousel owl-theme">
+            
+            <div class="testimonial-box">
+              <div class="author-test">
+                <img src="{{ url_for('static', filename= 'img/velocidade.png') }}" style="height:5rem; padding-bottom: 0.6rem;" alt="" class="rounded-circle b-shadow-a">
+                <span class="author">Tiago - Joiner for the Modern kitchen project</span>
+              </div>
+              <div class="content-test">
+                <p class="description lead">
+                  with the 3D design of the planned furniture, it avoided a lot of rework and lack of understanding between us and the client.
+                </p>
+                <span class="comit"><i class="fa fa-quote-right"></i></span>
+              </div>
+            </div>
+            
+            <div class="testimonial-box">              
+              <div class="author-test">
+                <img src="{{ url_for('static', filename= 'img/velocidade.png') }}" style="height:5rem; padding-bottom: 0.6rem;" alt="" class="rounded-circle b-shadow-a">
+                <span class="author">Alfredo - General renovation project builder</span>
+              </div>
+              <div class="content-test">
+                <p class="description lead">
+                  One of the biggest differences I saw in you is the agility of changing/creating a project, depending on the change, even in front of the client.
+                </p>
+                <span class="comit"><i class="fa fa-quote-right"></i></span>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--/ Section Blog Star /-->
+<section id="blog" class="blog-mf sect-pt4 route">
+  <div class="container">
+      <div class="row">
+        <div class="col-sm-12">
+          <div class="title-box text-center">
+            <h3 class="title-a">
+              DIPLOMS
+            </h3>
+            <p class="subtitle-a">
+              Main degrees I earned focused on technology
+            </p>
+            <div class="line-mf"></div>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card card-blog">
+            <div class="card-img">
+              <img src="{{ url_for('static', filename= 'img/diploma.png') }}" alt="" class="img-fluid">
+            </div>
+            <div class="card-body">
+              <div class="card-category-box">
+                <div class="card-category">
+                  <h6 class="category">GRADUATION</h6>
+                </div>
+              </div>
+              <h3 class="card-title">SOFTWARE ENGINEERING</h3>
+              <p class="card-description">
+                Very important knowledge and the basis for starting a journey to make people's lives easier
+              </p>
+            </div>
+            <div class="card-footer">
+              <div class="post-author">                                
+                  <span class="author">Estácio 2024</span>                
+              </div>              
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card card-blog">
+            <div class="card-img">
+              <img src="{{ url_for('static', filename= 'img/puc.png') }}" alt="" class="img-fluid">
+            </div>
+            <div class="card-body">
+              <div class="card-category-box">
+                <div class="card-category">
+                  <h6 class="category">GRADUATION (ESPECIALIZATION)</h6>
+                </div>
+              </div>
+              <h3 class="card-title">RPA E HYPERAUTOMATION</h3>
+              <h3 class="card-title">(in progress)</h3>
+              <p class="card-description">
+                Specialization in Robotic Process Automation with a focus on being a reference in the objective of optimizing processes as much as possible, letting the machine do the "heavy" work.
+              </p>
+            </div>
+            <div class="card-footer">
+              <div class="post-author">                               
+                  <span class="author">PUC MINAS 2024</span>               
+              </div>             
+            </div>
+          </div>
+        </div>        
+      </div>
+    </div>
+  <br>
+  <hr />
+  <br>
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-12">
+          <div class="title-box text-center">
+            <h3 class="title-a">              
+              OUR YOUTUBE CHANNEL
+              <img src="{{ url_for('static', filename= 'img/youtube1.png') }}" alt="youtube icon" style="height:4rem; padding-bottom: 0.6rem;" class="img-fluid">
+            </h3>
+            <p class="subtitle-a">
+              Channel I created to relax and train editing skills, who knows, maybe create classes in the future
+            </p>
+            <div class="line-mf"></div>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card card-blog">
+            <div class="card-img">
+              <a href="https://www.youtube.com/watch?v=rWnVYdBN8pU" target="_blank"><img src="{{ url_for('static', filename= 'img/videoYou.PNG') }}" alt="" class="img-fluid"></a>
+            </div>
+            <div class="card-body">
+              <div class="card-category-box">
+                <div class="card-category">
+                  <h6 class="category">Relaxation / Video editing</h6>
+                </div>
+              </div>
+              <h3 class="card-title"><a href="https://www.youtube.com/watch?v=rWnVYdBN8pU" target="_blank">Watch my gameplay videos</a></h3>
+              <p class="card-description">
+                Channel session focused on video editing skills training.
+                I don't intend to become a YouTuber, it's more for fun combined with knowledge.
+              </p>
+            </div>
+            <div class="card-footer">
+              <div class="post-author">
+                <a href="#">
+                  <img src="{{ url_for('static', filename= 'img/icosoul.png') }}" alt="" class="avatar rounded-circle">
+                  <span class="author">SoulBopeDev</span>
+                </a>
+              </div>
+              <div class="post-date">
+                <span class="ion-social-youtube"></span> 5 vídeos
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card card-blog">
+            <div class="card-img">
+              <a href="https://www.youtube.com/watch?v=rWnVYdBN8pU" target="_blank"><img src="{{ url_for('static', filename= 'img/under-construction.jpg') }}" alt="" class="img-fluid"></a>
+            </div>
+            <div class="card-body">
+              <div class="card-category-box">
+                <div class="card-category">
+                  <h6 class="category">Tutorials/Courses</h6>
+                </div>
+              </div>
+              <h3 class="card-title"><a href="https://www.youtube.com/watch?v=rWnVYdBN8pU" target="_blank">Coming soon - tutorials and courses</a></h3>
+              <p class="card-description">                
+                I've always wanted to create courses that simplify some things that I already have some experience with.
+                even more so for people who have some difficulty purchasing courses.
+              </p>
+            </div>
+            <div class="card-footer">
+              <div class="post-author">
+                <a href="#">
+                  <img src="{{ url_for('static', filename= 'img/icosoul.png') }}" alt="" class="avatar rounded-circle">
+                  <span class="author">SoulBopeDev</span>
+                </a>
+              </div>
+              <div class="post-date">
+                <span class="ion-social-youtube"></span> 0 vídeos
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card card-blog">
+            <div class="card-img">
+              <a href="https://www.youtube.com/watch?v=rWnVYdBN8pU" target="_blank"><img src="{{ url_for('static', filename= 'img/under-construction.jpg') }}" alt="" class="img-fluid"></a>
+            </div>
+            <div class="card-body">
+              <div class="card-category-box">
+                <div class="card-category">
+                  <h6 class="category">Personal projects</h6>
+                </div>
+              </div>
+              <h3 class="card-title"><a href="https://www.youtube.com/watch?v=rWnVYdBN8pU" target="_blank">Comming soon - Personal projects</a></h3>
+              <p class="card-description">
+                I have a lot of ideas for personal projects that I want to do in life,
+                I intend to create a channel to save and/or inspire other people.
+              </p>
+            </div>
+            <div class="card-footer">
+              <div class="post-author">
+                <a href="#">
+                  <img src="{{ url_for('static', filename= 'img/icosoul.png') }}" alt="" class="avatar rounded-circle">
+                  <span class="author">SoulBopeDev</span>
+                </a>
+              </div>
+              <div class="post-date">
+                <span class="ion-social-youtube"></span> 0 vídeos
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--/ Section Blog End /-->
+
+  <!--/ Section Contact-Footer Star /-->
+  <section class="paralax-mf footer-paralax bg-image sect-mt4 route" style="background-image: url({{ url_for('static', filename= 'img/space.jpg') }})">
+    <div class="overlay-mf"></div>
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-12">
+          <div class="contact-mf">
+            <div id="contact" class="box-shadow-full">
+              <div class="row">                
+                <div class="col-md-6">
+                  <div class="title-box-2 pt-4 pt-md-0">
+                    <h5 class="title-left">
+                      Contact
+                    </h5>
+                  </div>
+                  <div class="more-info">
+                    <p class="lead">
+                      Get in touch with new ideas and business opportunities together!<br/> 
+                      <br>
+                      "Don't wait for extraordinary opportunities. Take Ordinary Occasions and Make Them Special"
+                      - Orison Marden
+                    </p>
+                    <ul class="list-ico">
+                      <li><span class="ion-ios-location"></span> SAQUAREMA, RIO DE JANEIRO - BR</li>
+                      <li><span class="ion-ios-telephone"></span> (22) 99724-3748</li>
+                      <li><span class="ion-email"></span> soulbopedev@yahoo.com </li>
+                    </ul>
+                  </div>
+                  <div class="socials">
+                    <ul>
+                      <li><a href="https://www.github.com/Soulbope" target="_blank"><span class="ico-circle"><i class="ion-social-github"></i></span></a></li>
+                      <li><a href="https://www.instagram.com/wagnermonstro51/" target="_blank"><span class="ico-circle"><i class="ion-social-instagram"></i></span></a></li>
+                      <li><a href="https://www.linkedin.com/in/wagner-soulbope/" target="_blank"><span class="ico-circle"><i class="ion-social-linkedin"></i></span></a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-12">
+            <div class="copyright-box">
+              <p class="copyright">&copy; Copyright <strong>DevFolio</strong>. All Rights Reserved</p>
+              <div class="credits">
+                <!--
+                  All the links in the footer should remain intact.
+                  You can delete the links only if you purchased the pro version.
+                  Licensing information: https://bootstrapmade.com/license/
+                  Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/buy/?theme=DevFolio
+                -->
+                Designed by Wagner with a template from <a href="https://bootstrapmade.com/">BootstrapMade</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </section>
+  <!--/ Section Contact-footer End /-->
+
+  <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
+  <div id="preloader"></div>
+
+  <!-- JavaScript Libraries -->
+
+  <link href="{{ url_for('static', filename= 'img/icosoul.png') }}" rel="icon">
+  
+  <script src="{{ url_for('static', filename= 'lib/jquery/jquery.min.js') }}"></script>
+  <script src="{{ url_for('static', filename= 'lib/jquery/jquery-migrate.min.js') }}"></script>
+  <script src="{{ url_for('static', filename= 'lib/popper/popper.min.js') }}"></script>
+  <script src="{{ url_for('static', filename= 'lib/bootstrap/js/bootstrap.min.js') }}"></script>
+  <script src="{{ url_for('static', filename= 'lib/easing/easing.min.js') }}"></script>
+  <script src="{{ url_for('static', filename= 'lib/counterup/jquery.waypoints.min.js') }}"></script>
+  <script src="{{ url_for('static', filename= 'lib/counterup/jquery.counterup.js') }}"></script>
+  <script src="{{ url_for('static', filename= 'lib/owlcarousel/owl.carousel.min.js') }}"></script>
+  <script src="{{ url_for('static', filename= 'lib/lightbox/js/lightbox.min.js') }}"></script>
+  <script src="{{ url_for('static', filename= 'lib/typed/typed.min.js') }}"></script>
+  <!-- Contact Form JavaScript File -->
+  <script src="{{ url_for('static', filename= 'contactform/contactform.js') }}"></script>
+
+  <!-- Template Main Javascript File -->
+  <script src="{{ url_for('static', filename= 'js/scripts.js') }}"></script>
+
+</body>
+</html>
+
